@@ -6,3 +6,5 @@
 
 - A unified interface for video call configuration
 - A unified customisable suite of UI framework components
+
+Find out more: https://crossvid.github.io
